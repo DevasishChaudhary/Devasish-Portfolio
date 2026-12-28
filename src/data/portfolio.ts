@@ -6,7 +6,7 @@ export const PORTFOLIO = {
   role: "Full-Stack Developer",
   tagline: "I build scalable web apps, from pixel to server.",
   location: "Nepal, Kathmandu",
-  resumeUrl: "/files/Kush_Shah_CV.pdf",
+  resumeUrl: "/files/Devasish_Chaudhary_CV",
 
   about: `I'm a passionate Full-Stack Developer specialising in modern, scalable web applications. With a strong foundation in the MERN stack, I craft solutions that are both performant and delightful to use. I'm constantly evolving with new technologies to push the limits of what's possible on the web.`,
 
