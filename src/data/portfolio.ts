@@ -130,7 +130,7 @@ export const PORTFOLIO = {
         "JWT Authentication",
       ],
       liveUrl: "",
-      githubUrl: "https://github.com/DevasishChaudhary/ImageGallery_MERN",
+      githubUrl: "https://github.com/DevasishChaudhary/ImageGallery_MERN_TS",
       year: "2026",
       isLive: false,
       featured: true,
